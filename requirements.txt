@@ -1,0 +1,5 @@
+colorama
+droidrun
+flet==0.14.0
+llama_index
+pydantic
